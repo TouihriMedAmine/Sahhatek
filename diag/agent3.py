@@ -1,4 +1,5 @@
 import json
+import os
 import re
 import httpx
 from typing import TypedDict, List, Set, Optional,Dict
@@ -12,8 +13,8 @@ from langchain.tools import tool
 http_client = httpx.Client(verify=False)
 
 client = OpenAI(
-    api_key="sk-ada9945ddcda497c9a8c5c59e2428478",
-    base_url="https://tokenfactory.esprit.tn/api",
+    api_key=os.environ.get("HEALTHCARE_API_KEY", ""),
+    base_url=os.environ.get("HEALTHCARE_BASE_URL", "https://tokenfactory.esprit.tn/api"),
     http_client=http_client
 )
 

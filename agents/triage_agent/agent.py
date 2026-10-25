@@ -74,7 +74,7 @@ def log_to_langsmith(event_name: str, payload: dict):
 # ============================================================
 # CONFIGURATION & CONSTANTS
 # ============================================================
-API_KEY = os.getenv("HEALTHCARE_API_KEY", "sk-181c41d701ea417b90694f49adebd97d")
+API_KEY = os.getenv("HEALTHCARE_API_KEY", "")
 BASE_URL = os.getenv("HEALTHCARE_BASE_URL", "https://tokenfactory.esprit.tn/api")
 
 # Initialize global clients

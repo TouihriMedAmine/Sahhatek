@@ -1,5 +1,6 @@
 
 import json
+import os
 import re
 import time
 import logging
@@ -17,8 +18,8 @@ logger = logging.getLogger(__name__)
 
 # CONFIG
 # TODO: Move these to settings.py properly later
-API_KEY = "sk-181c41d701ea417b90694f49adebd97d"
-BASE_URL = "https://tokenfactory.esprit.tn/api"
+API_KEY = os.environ.get("HEALTHCARE_API_KEY", "")
+BASE_URL = os.environ.get("HEALTHCARE_BASE_URL", "https://tokenfactory.esprit.tn/api")
 
 # Initialize clients
 _http_client = None

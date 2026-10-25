@@ -6,8 +6,10 @@ Integrates: Symptom Extraction + Diagnosis + Location Services
 # CONFIG
 HOST = "localhost"
 PORT = 5000
-API_KEY = "sk-181c41d701ea417b90694f49adebd97d"
-BASE_URL = "https://tokenfactory.esprit.tn/api"
+import os
+
+API_KEY = os.environ.get("HEALTHCARE_API_KEY", "")
+BASE_URL = os.environ.get("HEALTHCARE_BASE_URL", "https://tokenfactory.esprit.tn/api")
 
 import json
 import re

@@ -66,7 +66,7 @@ LANGCHAIN_API_KEY=ls_a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6
 LANGCHAIN_TRACING_V2=true
 LANGCHAIN_PROJECT=sahatek-dev
 LANGCHAIN_ENDPOINT=https://api.smith.langchain.com
-GROQ_API_KEY=gsk_xxxxxxxxxxxx
+GROQ_API_KEY=
 DEBUG=True
 ```
 
